@@ -10,7 +10,7 @@ client.once("ready", async () => {
         name: "ping",
         description: "Replies with Pong!",
     }];
-    await client.application.commands.set(data, 'server_id');
+    await client.application.commands.set(data);
     console.log("Ready!");
 });
 
